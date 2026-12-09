@@ -1,4 +1,4 @@
-FROM ghcr.io/irondragonservices/iron-debian:13@sha256:1facec76eb78a15026530ca5cfa4bc76cabe1bfbe4fd4fddcee7a8df21feddb1
+FROM ghcr.io/irondragonservices/iron-debian:13@sha256:e271ddb1b66058b98d9c73a6ffe33bbf7fdf765c2dd765f427ab6818eae28357
 
 # apt is deliberately still present in the base image; post-install.sh below is
 # what removes it, once nothing else will need it.
